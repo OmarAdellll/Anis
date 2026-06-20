@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color: #ff784f;
+  --bg-color: #f4e9d8;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #fafafa;
+  color: #333;
+  margin: 0;
+
+}
+
+
+nav {
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  background-color: var(--bg-color);
+  align-items: center;
+  margin-bottom: 0%;
+  /* top: 0;
+  width: 100%;
+  position: fixed;
+  z-index: 1000; */
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 55px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+/* .home_nav {
+  color: var(--main-color);
+} */
+
+.active-nav {
+  color: var(--main-color);
+  font-weight: 500;
+}
+
+i {
+  color: var(--main-color);
+}
+
+nav img {
+  height: 45px;
+  width: 45px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.2s;
+
+}
+
+nav span {
+  margin-top: inherit;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+}
+
+.nav_logo {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+}
+
+.logo_name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo_name span {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+}
+
+.profile-icon {
+  position: relative;
+  color: #333;
+  font-size: 25px;
+}
+
+.profile-icon i {
+  cursor: pointer;
+}
+
+.profile-name {
+  position: absolute;
+  top: 120%;
+  left: 50%;
+  color: #333;
+  transform: translateX(-50%);
+  background-color: #f4e9d8;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+}
+
+.profile-icon:hover .profile-name {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+nav span {
+  margin-top: inherit;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+}
+
+li a:hover {
+  color: var(--main-color);
+}
+
+nav div button {
+  border: var(--main-color) solid 1px;
+  background-color: transparent;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-radius: 5px;
+  padding: 5px 10px;
+  color: var(--main-color);
+  margin: 5px;
+  transition: all 0.2s;
+}
+
+nav div button:hover {
+  color: var(--bg-color);
+  background-color: var(--main-color);
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  margin-top: 100px;
+
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* FAQ section */
+.faq-box {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 15px;
+  border: 1px solid #e7e7e7;
+}
+
+.faq-header {
+  padding: 15px 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 15px;
+  align-items: center;
+}
+
+.faq-header:hover {
+  background: #f2f2f2;
+}
+
+.faq-content {
+  padding: 0 20px 15px 20px;
+  display: none;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* Safety Guide */
+.guide-section {
+  margin-top: 60px;
+}
+
+.guide-section h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.guide-section ol {
+  padding-left: 18px;
+}
+
+.guide-section li {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.guide-section li p {
+  margin: 5px 0 0 0;
+  font-weight: 400;
+  color: #555;
+  line-height: 1.5;
+}
+
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #ff784f;
+  padding: 40px 10px;
+  color: #000;
+  font-family: 'Arial', sans-serif;
+  line-height: 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo img {
+  width: 70px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-col h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer-col a {
+  display: block;
+  color: #000;
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.socials i {
+  font-size: 22px;
+  margin-right: 15px;
+  cursor: pointer;
+  color: #000;
+}
+
+.socials i:hover {
+  opacity: 0.7;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-brand,
+  .footer-links {
+    justify-content: center;
+  }
+
+
+
+  .btn-upload {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .content-area {
+    padding: 30px 20px;
+  }
+}

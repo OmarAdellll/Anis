@@ -1,0 +1,624 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+:root{
+    --main-color:#ff784f;
+    --bg-color:#f4e9d8;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+nav{
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--bg-color);
+    align-items: center;
+    margin-bottom: 0%;
+}
+ nav ul{
+    display: flex;
+    list-style: none;
+    gap: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;;
+}
+.home_nav{
+    color: var(--main-color);
+}
+i{
+    color: var(--main-color);
+}
+
+
+.profile-icon{
+    position: relative;
+    color: #333 ; 
+    font-size: 25px;    
+}
+
+.profile-icon i{
+    cursor:pointer;   
+}
+
+.profile-name{
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    color: #333 ; 
+    transform: translateX(-50%);
+    background-color: #f4e9d8;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;    
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.profile-icon:hover .profile-name{
+    opacity: 1;
+    visibility: visible;
+}
+
+nav img{
+    height: 45px;;
+    width: 45px;
+    float: left;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.logo_name{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+nav span{
+    margin-top: inherit;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+}
+li a:hover{
+    color: var(--main-color);
+}
+
+nav div button{
+    border: var(--main-color) solid 1px;
+    background-color:transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color:var(--main-color);
+    margin: 5px;
+    transition: all 0.2s;
+}
+nav div button:hover{
+    color: var(--bg-color);
+    background-color: var(--main-color);
+}
+.header{
+    display: flex;
+    position: relative;
+    justify-content:center;
+    align-items: center;
+    margin-top: 0;
+    background-image: url("home2.png");
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    opacity: 0.9;
+    z-index: 0;
+}
+.header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 550px;
+    background-color: rgba(0,0,0,0.6); /* غيري الشفافية من 0.1 لـ 0.6 */
+    z-index: 0;
+}
+.header .h_btn h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    position: relative;
+    z-index: 2 ;
+}
+.header .h_btn .button1{
+    border: var(--main-color) solid 1px;
+    background-color: var(--main-color);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    color:#ffffff;
+    position: relative;
+    z-index: 2;
+
+}
+.header .h_btn .button2{
+    border: var(--main-color) solid 1px;
+    background-color:transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color:#F4E9D8;
+    position: relative;
+    z-index: 2;
+    transition: all 0.2s;
+}
+.header .h_btn .button2:hover{
+    background-color: var(--main-color);
+}
+.statistics{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    background-color: var(--bg-color);
+    height: 300px;
+    width: 100%;
+    margin-bottom: 0px;
+}
+.box_s{
+    display: inline-block;
+    border: peachpuff solid 2px;
+    background-color: peachpuff;
+    /* padding: 15px 70px; */
+    width: 30%;
+    border-radius: 5px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--main-color);
+
+}
+.box_s p{
+    font-size: larger;
+    color: black;
+}
+.container .join_us {
+    background-color: var(--bg-color);
+    height: 300px;
+    width: 100%;
+    margin-bottom: 0px;
+}
+.container .join_us h1 {
+    text-align: center;
+    margin-top: 0px;
+}
+.container .join_us .box_j {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+.container .join_us .box_j div {
+    display: inline-block;
+    border: var(--main-color) solid 2px;
+    width: 390px;
+    padding: 0px 5px;
+    height: 150px;
+    border-radius: 5px;
+    text-align: start;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--main-color);
+}
+.container .join_us .box_j div i{
+    margin-bottom: 3px;
+    margin-top: 8px;
+}
+.container .join_us .box_j div h2 {
+    margin-top: 3px;
+    color: black;
+}
+.highlight {
+    color: var(--main-color); 
+}
+.container .join_us .box_j div p{
+    font-size: larger;
+    color: black;
+}
+.container .who_are_we{
+    width: 100%;
+    background-color: var(--bg-color);
+    height: 380px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+}
+.container .who_are_we img{
+    float: left;
+    width: 30%;
+    height: 380px;
+}
+
+.container .who_are_we .text h1{
+    margin-top: 0px;
+    text-align: center;
+}
+.container .who_are_we .text{
+    padding-left: 500px;
+    height: 380px;
+}
+
+section{
+    background-color: var(--bg-color);
+    margin-top: 0px;
+    margin-bottom: 0px;
+    height: 300px;
+}
+section h1{
+    margin-top: 0px;
+    text-align: center;
+
+}
+section .services{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    
+}
+section .services div{
+    width: 20%;
+    background-color: peachpuff;
+    border: peachpuff solid 1px;
+    border-radius: 5px;
+    box-shadow:0px 0px 0px 0px #ddd;
+    padding: 10px;
+    height: 200px;
+}
+
+section button{
+    color: #ffffff;
+    background-color: var(--main-color);
+    padding: 10px;
+    border: var(--main-color) solid 1px;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 10px;
+    font-weight: bolder;
+    transition: 0.3s;
+}
+section button:hover{
+    transform: translateY(-5px); /* يرفع الزرار لفوق شوية */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); /* يعمل ظل قوي تحت */
+}
+section p{
+    color: rgb(77, 77, 77);
+    font-weight:lighter;
+}
+section .services span{
+    font-size:larger;
+    font-weight: bold;
+
+}
+section .services i{
+    float: right;
+    font-size: x-large;
+}
+
+.container .help_us{
+    width: 100%;
+    background-color: var(--bg-color);
+    height: 500px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    
+}
+.container .help_us img{
+    float: right;
+    width: 40%;
+    height: 380px;
+}
+
+.container .help_us .help_us_text h1{
+    margin-top: 0px;
+    text-align: center;
+}
+.container .help_us .help_us_text p{
+    padding-top: 70px;
+    padding-left: 70px;
+    font-size: larger;
+}
+.container .help_us .help_us_text{
+    padding-left: 50px;
+    height: 380px;
+}
+.container .help_us .help_us_text button{
+    color: #ffffff;
+    background-color: var(--main-color);
+    padding: 10px 25px;
+    border: var(--main-color) solid 1px;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 47%;
+    font-weight: bolder;
+    transition: 0.3s;
+}
+.help_us_text button:hover{
+    transform: translateY(-5px); /* يرفع الزرار لفوق شوية */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #ff784f;
+  padding: 40px 10px;
+  color: #000;
+  font-family: 'Arial', sans-serif;
+  line-height: 20px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo img {
+  width: 70px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-col h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer-col a {
+  display: block;
+  color: #000;
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  text-decoration: underline;
+}
+
+.socials i {
+  font-size: 22px;
+  margin-right: 15px;
+  cursor: pointer;
+  color: #000;
+}
+
+.socials i:hover {
+  opacity: 0.7;
+}
+
+
+/* ===== Services section — professional polish ===== */
+section {
+    height: auto;
+    padding: 70px 20px 90px;
+    background-color: var(--bg-color);
+}
+
+section h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1f1f1f;
+    margin-bottom: 8px;
+    position: relative;
+    text-align: center;
+}
+
+/* Decorative underline accent below the heading */
+section h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--main-color);
+    border-radius: 4px;
+    margin: 14px auto 0;
+}
+
+section .services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding: 0 10px;
+}
+
+section .services div {
+    width: auto;
+    height: auto;
+    min-height: 260px;
+    background: #ffffff;
+    border: 1px solid rgba(255, 120, 79, 0.15);
+    border-radius: 16px;
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+section .services div::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--main-color);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+section .services div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 32px rgba(255, 120, 79, 0.2);
+    border-color: rgba(255, 120, 79, 0.35);
+}
+
+section .services div:hover::before {
+    transform: scaleX(1);
+}
+
+section .services span {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1f1f1f;
+    display: block;
+    margin-bottom: 14px;
+    line-height: 1.3;
+    padding-right: 40px;
+}
+
+section .services i {
+    position: absolute;
+    top: 24px;
+    right: 22px;
+    float: none;
+    font-size: 1.5rem;
+    width: 44px;
+    height: 44px;
+    background: #fff4ed;
+    color: var(--main-color);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+section .services div:hover i {
+    background: var(--main-color);
+    color: white;
+    transform: rotate(-6deg) scale(1.05);
+}
+
+section .services p {
+    color: #555;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin: 0;
+    flex: 1;
+}
+
+section button {
+    align-self: center;
+    color: #ffffff;
+    background-color: var(--main-color);
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    margin-top: 18px;
+    margin-left: 0;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.2px;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+section button:hover {
+    background-color: #e85b30;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 120, 79, 0.4);
+}
+
+section .services a {
+    margin-top: auto;
+    align-self: center;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    section .services {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 720px;
+    }
+}
+
+@media (max-width: 560px) {
+    section .services {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    section h1 {
+        font-size: 1.7rem;
+    }
+}
+
+
+
+
+/* ===== Statistics Section ===== */
+.statistics {
+    display: flex;
+    justify-content: center; /* بيخلي المربعات تتوسط الشاشة بالظبط */
+    align-items: center;
+    gap: 30px;               /* مسافة ثابتة ومنظمة بين المربعات */
+    background-color: var(--bg-color); /* نفس الخلفية البيج بتاعتك */
+    padding: 50px 20px;      /* مساحة داخلية بدل الارتفاع الثابت عشان الشاشات الصغيرة */
+    width: 100%;
+    box-sizing: border-box;  /* عشان الحواف والـ padding متعملش سكرول أفقي */
+    flex-wrap: wrap;         /* عشان المربعات تنزل تحت بعض تلقائي في الموبايل */
+}
+
+.box_s {
+    background-color: peachpuff; /* نفس اللون اللي أنت اخترته */
+    border: peachpuff solid 2px;
+    padding: 30px 20px;          /* مسافة داخلية تخلي شكل المربع مريح */
+    width: 280px;                /* عرض ثابت ومناسب لكل مربع عشان التناسق */
+    border-radius: 8px;          /* حواف دائرية ناعمة تتماشى مع الـ 5px والـ 12px اللي في موقعك */
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--main-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03); /* ظل خفيف جداً يدي لمسة جمالية بدون ما يغير الخلفية */
+    transition: transform 0.3s ease; /* حركة ناعمة لما الماوس ييجي عليه */
+}
+
+/* حركة بسيطة لما المستخدم يمرر الماوس فوق المربع */
+.box_s:hover {
+    transform: translateY(-5px); 
+}
+
+.box_s h1 {
+    font-size: 2.5rem;           /* حجم رقم كبير وواضح */
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.box_s p {
+    font-size: 1.05rem;          /* حجم كلام متناسق */
+    color: black;                /* نفس اللون الأسود اللي كنت كاتب بيه */
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* ضبط الأبعاد للموبايل */
+@media (max-width: 600px) {
+    .statistics {
+        gap: 20px;
+        padding: 40px 15px;
+    }
+    .box_s {
+        width: 100%;             /* المربع بياخد العرض الكامل للموبايل */
+        max-width: 340px;        /* أقصى عرض يوصل له */
+    }
+}

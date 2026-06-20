@@ -1,0 +1,102 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+:root{
+    --main-color:#ff784f;
+    --bg-color:#f4e9d8;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+nav{
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--bg-color);
+    align-items: center;
+    margin-bottom: 0%;
+}
+ nav ul{
+    display: flex;
+    list-style: none;
+    gap: 55px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;;
+}
+.home_nav{
+    color: var(--main-color);
+}
+i{
+    color: var(--main-color);
+}
+
+
+.profile-icon{
+    position: relative;
+    color: #333 ; 
+    font-size: 25px;    
+}
+
+.profile-icon i{
+    cursor:pointer;   
+}
+
+.profile-name{
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    color: #333 ; 
+    transform: translateX(-50%);
+    background-color: #f4e9d8;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;    
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+}
+
+.profile-icon:hover .profile-name{
+    opacity: 1;
+    visibility: visible;
+}
+
+nav img{
+    height: 45px;;
+    width: 45px;
+    float: left;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.logo_name{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+nav span{
+    margin-top: inherit;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+}
+li a:hover{
+    color: var(--main-color);
+}
+
+nav div button{
+    border: var(--main-color) solid 1px;
+    background-color:transparent;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color:var(--main-color);
+    margin: 5px;
+    transition: all 0.2s;
+}
+nav div button:hover{
+    color: var(--bg-color);
+    background-color: var(--main-color);
+}
